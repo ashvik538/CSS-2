@@ -1,0 +1,40 @@
+/*body{
+    background-color: hsl(0, 0%, 11%);
+}
+#p1{
+    color: tomato;
+}
+#p2{
+    color: rgb(102, 222, 255);
+}
+#p3{
+    color:#59ff5f;
+}
+#p4{
+    color:hsl(283, 100%, 64%);
+}*/
+/*
+h1{
+    font-family: verdana, arial;
+}
+p{
+    font-family: "lucida console","courier new";
+    font-size:1em ;
+    font-weight: bold;
+    font-style: italic;
+
+}*/
+h1{
+   /* border-style: solid;
+    border-width: 3px;
+    border-color: hsl(296, 100%, 65%);*/
+    border: 3px solid hsl(300, 100%, 65%);
+    border-radius:20px ;
+}
+p{
+    border-bottom: 3px solid rgb(252, 21, 21);
+    border-top:3px solid rgb(255, 255, 28) ;
+    border-left: 3px dotted rgb(246, 170, 30);
+    border-right: 3px dotted rgb(83, 180, 83);
+    border-radius: 10px;
+}
